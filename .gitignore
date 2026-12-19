@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Downloaded YOLO model weights
+*.pt
+
+# Generated outputs (keep screenshots)
+outputs/*
+!outputs/screenshots/
+!outputs/screenshots/**
+
+# Unused sample screenshots
+samples/Screenshot*.png
